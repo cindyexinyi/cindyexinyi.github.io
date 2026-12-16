@@ -11,7 +11,13 @@
       "entries": [
         {
           "title": "Self-haunted",
-          "venue": "Machine with Magnets, Rhode Island, United States"
+          "venue": "Machine with Magnets, Rhode Island, United States",
+          "images": [
+            {
+              "src": "/assets/self-haunted-installation.jpg",
+              "alt": "Self-haunted at Machine with Magnets, with colorful wall-mounted works beside the red exhibition title."
+            }
+          ]
         },
         {
           "title": "Technically Sweet",
