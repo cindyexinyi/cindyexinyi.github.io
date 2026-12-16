@@ -515,6 +515,64 @@
     "statement": "Through fabric and the form of hopscotch, the work explores childhood as a social construct. Rather than originating as a children’s game, hopscotch began as a military exercise designed to regulate soldiers’ bodies and movements. From children regarded as “miniature adults” in ancient Greece and Rome to the disciplining of bodies and behavior throughout contemporary childhood, the boundaries between childhood and adulthood are becoming increasingly blurred."
   },
   {
+    "id": "puzzle",
+    "title": "🧩",
+    "year": 2026,
+    "series": [
+      "The Disappearance of Childhood"
+    ],
+    "medium": [
+      "Sculpture and textile"
+    ],
+    "keywords": [],
+    "dimensions": "180 x 60 x 5 CM",
+    "materials": "Fabric, found children's clothes, beads, found toys, wood, 2026",
+    "description": null,
+    "thumbnail": "/assets/puzzle-cover.jpg",
+    "images": [
+      {
+        "src": "/assets/puzzle-2384.jpg",
+        "alt": "Front view of colorful padded textiles in a tall black wooden frame",
+        "width": 2000,
+        "height": 3000
+      },
+      {
+        "src": "/assets/puzzle-2386.jpg",
+        "alt": "Reverse view of the textile sculpture",
+        "width": 2000,
+        "height": 3000
+      },
+      {
+        "src": "/assets/puzzle-2388.jpg",
+        "alt": "Angled view showing the wooden frame and projecting toy",
+        "width": 2000,
+        "height": 3000
+      },
+      {
+        "src": "/assets/puzzle-2374.jpg",
+        "alt": "Silver face surrounded by alphabet beads",
+        "width": 2250,
+        "height": 3000
+      },
+      {
+        "src": "/assets/puzzle-2375.jpg",
+        "alt": "Green fabric edged with colorful beads",
+        "width": 2000,
+        "height": 3000
+      },
+      {
+        "src": "/assets/puzzle-2376.jpg",
+        "alt": "Striped fabric, bronze beads and a green plush toy",
+        "width": 2000,
+        "height": 3000
+      }
+    ],
+    "video": null,
+    "featured": false,
+    "exhibitions": [],
+    "statement": "The work uses secondhand children’s clothing, fabric, toys, and beads within a wooden frame, creating a compressed structure in which soft materials are forced to form boundaries. Rather than being predetermined, these boundaries emerge through density, exclusion, and the occupation of space. Western jigsaw puzzles originated as dissected maps, carrying colonial visions of the world and forms of geopolitical instruction rooted in violence. Through repeated play from an early age, children learn to assemble the world as discrete, bounded territories, shaping how they come to understand its geography and political order. Drawing on this imagery, the work shifts attention to how boundaries are produced, rather than existing naturally, they are learned, internalized, and normalized through compression, division, and exclusion."
+  },
+  {
     "id": "map",
     "title": "🗺️",
     "year": 2025,
