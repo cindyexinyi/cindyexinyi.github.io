@@ -226,6 +226,40 @@
     "statement": "The animation examines how advertising, cartoons, and television shape children’s self-image and expectations of adulthood. The childhood dream of becoming a hero gives way to earning a living by impersonating one in Times Square. Juxtaposing heroic narratives with the labor of performance, the work considers how mass media packages aspirations into images to identify with, which individuals later perform for income. Childhood’s promises do not disappear; they are repriced within the economic realities of adulthood."
   },
   {
+    "id": "drool",
+    "title": "Drool",
+    "year": 2026,
+    "series": [
+      "Gardening"
+    ],
+    "medium": [
+      "Painting"
+    ],
+    "keywords": [],
+    "dimensions": "20 x 20 CM",
+    "materials": "Acrylic painted on wood panel, 2026",
+    "description": null,
+    "thumbnail": "/assets/drool-cover.jpg",
+    "images": [
+      {
+        "src": "/assets/drool-1.jpg",
+        "alt": "Drool, an upside-down gnome holding a string of pearls among green stems",
+        "width": 3000,
+        "height": 2000
+      },
+      {
+        "src": "/assets/drool-2.jpg",
+        "alt": "Drool, full view of the wood panel on a white wall",
+        "width": 2000,
+        "height": 3000
+      }
+    ],
+    "video": null,
+    "featured": false,
+    "exhibitions": [],
+    "statement": null
+  },
+  {
     "id": "gnomes-animation",
     "title": "GNOMES",
     "year": 2026,
